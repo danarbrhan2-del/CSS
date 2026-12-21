@@ -1,0 +1,43 @@
+
+.parent {
+    background-color: #484946;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(12, 1fr);
+    gap: 6px;
+}
+    
+.div1 {
+    background-color: #ff0000;
+    grid-column: span 3 / span 3;
+}
+
+.div3 {
+    background-color: #0000ff;
+    grid-column: span 5 / span 5;
+    grid-row: span 5 / span 5;
+    grid-row-start: 2;
+}
+
+.div4 {
+    background-color: #00ff00;
+    grid-column: span 7 / span 7;
+    grid-row: span 5 / span 5;
+    grid-column-start: 6;
+    grid-row-start: 2;
+}
+
+.div5 {
+    background-color: #ffff00;
+    grid-column: span 12 / span 12;
+    grid-column-start: 1;
+    grid-row-start: 12;
+}
+
+.div7 {
+    background-color: #ff00ff;
+    grid-column: span 2 / span 2;
+    grid-column-start: 11;
+    grid-row-start: 7;
+}
+        
